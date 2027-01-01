@@ -4,6 +4,13 @@ CP-JEPA adapts a pretrained CLIP ViT-B/16 encoder for face presentation attack d
 
 This repository contains the code and experiment records for standard OCIM cross-dataset evaluation, CelebA-Spoof additional-source training and transfer, two-source training, and SiW-Mv2 unseen-attack evaluation.
 
+## Live Demo
+
+Try CP-JEPA using image uploads, video uploads, or camera capture.
+
+**[Launch CP-JEPA Demo](https://aminuyusufmr.github.io/cp-jepa-web/)**
+
+
 ## Architecture
 
 ![CP-JEPA training architecture](figures/architecture.jpg)
